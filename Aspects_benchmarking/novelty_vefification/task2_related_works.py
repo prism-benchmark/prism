@@ -306,11 +306,11 @@ def _normalize_candidate(
     if not venue and isinstance(publication_venue, dict):
         venue = publication_venue.get("name") or ""
 
-    url = item.get("url")
-    if not url:
-        open_access = item.get("openAccessPdf") or {}
-        if isinstance(open_access, dict):
-            url = open_access.get("url")
+    open_access = item.get("openAccessPdf") or {}
+    open_access_pdf_url = (
+        open_access.get("url") if isinstance(open_access, dict) else None
+    )
+    url = item.get("url") or open_access_pdf_url
 
     score = item.get("score")
     if score is None:
@@ -332,6 +332,7 @@ def _normalize_candidate(
         "venue": venue,
         "abstract": abstract,
         "url": url,
+        "open_access_pdf_url": open_access_pdf_url,
         "embedding": None,
         "relevance_score": float(score) if score is not None else 0.0,
         "source_query": source,
@@ -346,6 +347,7 @@ def _format_candidate(candidate: Dict[str, Any]) -> Dict[str, Any]:
         "venue": candidate.get("venue"),
         "abstract": candidate.get("abstract"),
         "url": candidate.get("url"),
+        "open_access_pdf_url": candidate.get("open_access_pdf_url"),
         "embedding": candidate.get("embedding"),
     }
 
@@ -516,14 +518,14 @@ def _mmr_select(
 def _extract_contribution_names(contributions_raw: Any) -> List[str]:
     """
     Extract contribution names from structured or legacy format.
-    
+
     Handles:
     - New format: list of dicts with 'name' field
     - Legacy format: list of strings
     """
     if not isinstance(contributions_raw, list):
         return []
-    
+
     names: List[str] = []
     for item in contributions_raw:
         if isinstance(item, dict):
@@ -534,7 +536,7 @@ def _extract_contribution_names(contributions_raw: Any) -> List[str]:
         elif isinstance(item, str) and item.strip():
             # Legacy format: use string directly
             names.append(item.strip())
-    
+
     return names
 
 

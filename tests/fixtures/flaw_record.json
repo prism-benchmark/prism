@@ -1,0 +1,32 @@
+{
+  "paper_id": "paper_accept",
+  "micro_flaws": [
+    {
+      "flaw_id": "F1",
+      "raw_arguments": {
+        "Human_1": "boundedness assumption",
+        "Human_2": "the proof assumptions",
+        "LLM_Reviewer": "The theorem needs a boundedness assumption."
+      }
+    },
+    {
+      "flaw_id": "F2",
+      "raw_arguments": {
+        "Human_2": "baseline coverage is narrow",
+        "LLM_Reviewer": "The baseline coverage is narrow."
+      }
+    },
+    {
+      "flaw_id": "F3",
+      "raw_arguments": {
+        "LLM_Reviewer": "A target-only but valid observation."
+      }
+    }
+  ],
+  "evaluations": {
+    "F1": {"is_valid": true, "severity": "Critical"},
+    "F2": {"is_valid": true, "severity": "Minor"},
+    "F3": {"is_valid": true, "severity": "Minor"}
+  }
+}
+

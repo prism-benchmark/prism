@@ -1,0 +1,14 @@
+{
+  "Decision": "Reject",
+  "reviews": [
+    {
+      "Summary": "The paper proposes method Beta.",
+      "Weaknesses": "The novelty claim overlaps with known work."
+    },
+    {
+      "Summary": "The idea is understandable.",
+      "Weaknesses": "The main-component ablation is missing."
+    }
+  ]
+}
+

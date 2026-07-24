@@ -1,0 +1,5 @@
+Title: A Synthetic Rejected Paper
+
+We propose method Beta for classification. The claimed novelty overlaps with a
+known construction, and the ablation omits the main component.
+
