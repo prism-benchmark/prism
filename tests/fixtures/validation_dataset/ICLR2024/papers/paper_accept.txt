@@ -1,0 +1,5 @@
+Title: A Synthetic Accepted Paper
+
+We introduce method Alpha. The central theorem needs an unstated boundedness
+assumption. Our experiment compares against one baseline.
+

@@ -1,0 +1,288 @@
+\begin{thebibliography}{43}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Paper Copilot}(2024{\natexlab{a}})]{neurips2024}
+{Paper Copilot}.
+\newblock {NeurIPS 2024 Statistics}.
+\newblock \url{https://papercopilot.com/statistics/neurips-statistics/neurips-2024-statistics/}, 2024{\natexlab{a}}.
+\newblock Accessed: 2026-05-07.
+
+\bibitem[{Communications Chairs 2025}(2025)]{neurips2025blog}
+{Communications Chairs 2025}.
+\newblock Reflections on the 2025 review process from the program committee chairs.
+\newblock \url{https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/}, 2025.
+\newblock Accessed: 2026-05-07.
+
+\bibitem[{Paper Copilot}(2023)]{icml2023stats}
+{Paper Copilot}.
+\newblock {ICML} 2023 statistics.
+\newblock \url{https://papercopilot.com/statistics/icml-statistics/icml-2023-statistics/}, 2023.
+\newblock Accessed: 2026-04-06.
+
+\bibitem[{Paper Copilot}(2024{\natexlab{b}})]{icml2024stats}
+{Paper Copilot}.
+\newblock {ICML} 2024 statistics.
+\newblock \url{https://papercopilot.com/statistics/icml-statistics/icml-2024-statistics/}, 2024{\natexlab{b}}.
+\newblock Accessed: 2026-04-06.
+
+\bibitem[{Paper Copilot}(2025)]{icml2025stats}
+{Paper Copilot}.
+\newblock {ICML} 2025 statistics.
+\newblock \url{https://papercopilot.com/statistics/icml-statistics/icml-2025-statistics/}, 2025.
+\newblock Accessed: 2026-05-06.
+
+\bibitem[Su and Su(2026)]{icml2026policy_blog}
+Weijie Su and Buxin Su.
+\newblock Introducing {ICML} 2026 policy for self-ranking in reviews.
+\newblock \url{https://blog.icml.cc/2026/01/12/introducing-icml-2026-policy-for-self-ranking-in-reviews/}, January 2026.
+\newblock Accessed: 2026-05-06.
+
+\bibitem[Chang et~al.(2025)Chang, Li, Zhang, Kong, Wu, So, Guo, Zhu, and Wong]{chang-etal-2025-treereview}
+Yuan Chang, Ziyue Li, Hengyuan Zhang, Yuanbo Kong, Yanru Wu, Hayden Kwok-Hay So, Zhijiang Guo, Liya Zhu, and Ngai Wong.
+\newblock {T}ree{R}eview: A dynamic tree of questions framework for deep and efficient {LLM}-based scientific peer review.
+\newblock In Christos Christodoulopoulos, Tanmoy Chakraborty, Carolyn Rose, and Violet Peng, editors, \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing}, pages 15651--15682, Suzhou, China, November 2025. Association for Computational Linguistics.
+\newblock ISBN 979-8-89176-332-6.
+\newblock \doi{10.18653/v1/2025.emnlp-main.790}.
+\newblock URL \url{https://aclanthology.org/2025.emnlp-main.790/}.
+
+\bibitem[Gao et~al.(2024)Gao, Brantley, and Joachims]{gao2024reviewer2optimizingreviewgeneration}
+Zhaolin Gao, Kianté Brantley, and Thorsten Joachims.
+\newblock Reviewer2: Optimizing review generation through prompt generation, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.10886}.
+
+\bibitem[Yu et~al.(2024)Yu, Ding, Tan, Luo, Weng, Gong, Zeng, Cui, Han, Sun, Wu, Lan, and Li]{yu-etal-2024-automated-SEA}
+Jianxiang Yu, Zichen Ding, Jiaqi Tan, Kangyang Luo, Zhenmin Weng, Chenghua Gong, Long Zeng, RenJing Cui, Chengcheng Han, Qiushi Sun, Zhiyong Wu, Yunshi Lan, and Xiang Li.
+\newblock Automated peer reviewing in paper {SEA}: Standardization, evaluation, and analysis.
+\newblock In Yaser Al-Onaizan, Mohit Bansal, and Yun-Nung Chen, editors, \emph{Findings of the Association for Computational Linguistics: EMNLP 2024}, pages 10164--10184, Miami, Florida, USA, November 2024. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2024.findings-emnlp.595}.
+\newblock URL \url{https://aclanthology.org/2024.findings-emnlp.595/}.
+
+\bibitem[Zhu et~al.(2025)Zhu, Weng, Yang, and Zhang]{zhu-etal-2025-deepreview}
+Minjun Zhu, Yixuan Weng, Linyi Yang, and Yue Zhang.
+\newblock {D}eep{R}eview: Improving {LLM}-based paper review with human-like deep thinking process.
+\newblock In Wanxiang Che, Joyce Nabende, Ekaterina Shutova, and Mohammad~Taher Pilehvar, editors, \emph{Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 29330--29355, Vienna, Austria, July 2025. Association for Computational Linguistics.
+\newblock ISBN 979-8-89176-251-0.
+\newblock \doi{10.18653/v1/2025.acl-long.1420}.
+\newblock URL \url{https://aclanthology.org/2025.acl-long.1420/}.
+
+\bibitem[Weng et~al.(2025)Weng, Zhu, Bao, Zhang, Wang, Zhang, and Yang]{cyclereviewer}
+Yixuan Weng, Minjun Zhu, Guangsheng Bao, Hongbo Zhang, Jindong Wang, Yue Zhang, and Linyi Yang.
+\newblock Cycleresearcher: Improving automated research via automated review.
+\newblock In \emph{The Thirteenth International Conference on Learning Representations}, 2025.
+\newblock URL \url{https://openreview.net/forum?id=bjcsVLoHYs}.
+
+\bibitem[Liang et~al.(2024)Liang, Zhang, Cao, Wang, Ding, Yang, Vodrahalli, He, Smith, Yin, McFarland, and Zou]{liang2023largelanguagemodelsprovide}
+Weixin Liang, Yuhui Zhang, Hancheng Cao, Binglu Wang, Daisy~Yi Ding, Xinyu Yang, Kailas Vodrahalli, Siyu He, Daniel~Scott Smith, Yian Yin, Daniel~A. McFarland, and James Zou.
+\newblock Can large language models provide useful feedback on research papers? a large-scale empirical analysis.
+\newblock \emph{NEJM AI}, 1\penalty0 (8):\penalty0 AIoa2400196, 2024.
+\newblock \doi{10.1056/AIoa2400196}.
+\newblock URL \url{https://ai.nejm.org/doi/full/10.1056/AIoa2400196}.
+
+\bibitem[Wang et~al.(2024)Wang, Ma, Feng, Zhang, Yang, Zhang, Chen, Tang, Chen, Lin, Zhao, Wei, and Wen]{Wang_2024}
+Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu~Chen, Yankai Lin, Wayne~Xin Zhao, Zhewei Wei, and Jirong Wen.
+\newblock A survey on large language model based autonomous agents.
+\newblock \emph{Frontiers of Computer Science}, 18\penalty0 (6), March 2024.
+\newblock ISSN 2095-2236.
+\newblock \doi{10.1007/s11704-024-40231-1}.
+\newblock URL \url{http://dx.doi.org/10.1007/s11704-024-40231-1}.
+
+\bibitem[{ICLR 2026 Program Chairs}(2025)]{iclr2026policy}
+{ICLR 2026 Program Chairs}.
+\newblock Policies on large language model usage at {ICLR} 2026.
+\newblock \url{https://iclr.cc/FAQ/LLM}, August 2025.
+\newblock Accessed: 2026-05-07.
+
+\bibitem[{ICML}(2026)]{icml2026policy}
+{ICML}.
+\newblock Icml 2026 policy for llm use in reviewing.
+\newblock \url{https://icml.cc/Conferences/2026/LLM-Policy}, 2026.
+\newblock Accessed: 2026-04-28.
+
+\bibitem[Beygelzimer et~al.(2023)Beygelzimer, Dauphin, Liang, and Wortman~Vaughan]{beygelzimer2023neurips}
+Alina Beygelzimer, Yann~N Dauphin, Percy Liang, and Jennifer Wortman~Vaughan.
+\newblock Has the machine learning review process become more arbitrary as the field has grown? the neurips 2021 consistency experiment.
+\newblock \emph{arXiv preprint arXiv:2306.03262}, 2023.
+
+\bibitem[Lin(2004)]{lin-2004-rouge}
+Chin-Yew Lin.
+\newblock {ROUGE}: A package for automatic evaluation of summaries.
+\newblock In \emph{Text Summarization Branches Out}, pages 74--81, Barcelona, Spain, July 2004. Association for Computational Linguistics.
+\newblock URL \url{https://aclanthology.org/W04-1013/}.
+
+\bibitem[Papineni et~al.(2002)Papineni, Roukos, Ward, and Zhu]{papineni-etal-2002-bleu}
+Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu.
+\newblock {B}leu: a method for automatic evaluation of machine translation.
+\newblock In Pierre Isabelle, Eugene Charniak, and Dekang Lin, editors, \emph{Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics}, pages 311--318, Philadelphia, Pennsylvania, USA, July 2002. Association for Computational Linguistics.
+\newblock \doi{10.3115/1073083.1073135}.
+\newblock URL \url{https://aclanthology.org/P02-1040/}.
+
+\bibitem[Novikova et~al.(2017)Novikova, Du{\v{s}}ek, Cercas~Curry, and Rieser]{novikova-etal-2017-need}
+Jekaterina Novikova, Ond{\v{r}}ej Du{\v{s}}ek, Amanda Cercas~Curry, and Verena Rieser.
+\newblock Why we need new evaluation metrics for {NLG}.
+\newblock In \emph{Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing}, pages 2241--2252, Copenhagen, Denmark, September 2017. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/D17-1238}.
+\newblock URL \url{https://aclanthology.org/D17-1238}.
+
+\bibitem[Liu et~al.(2023)Liu, Iter, Xu, Wang, Xu, and Zhu]{liu-etal-2023-g}
+Yang Liu, Dan Iter, Yichong Xu, Shuohang Wang, Ruochen Xu, and Chenguang Zhu.
+\newblock {G}-eval: {NLG} evaluation using gpt-4 with better human alignment.
+\newblock In Houda Bouamor, Juan Pino, and Kalika Bali, editors, \emph{Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing}, pages 2511--2522, Singapore, December 2023. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2023.emnlp-main.153}.
+\newblock URL \url{https://aclanthology.org/2023.emnlp-main.153/}.
+
+\bibitem[Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez, and Stoica]{zheng2023judging}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric Xing, Hao Zhang, Joseph~E Gonzalez, and Ion Stoica.
+\newblock Judging llm-as-a-judge with mt-bench and chatbot arena.
+\newblock In A.~Oh, T.~Naumann, A.~Globerson, K.~Saenko, M.~Hardt, and S.~Levine, editors, \emph{Advances in Neural Information Processing Systems}, volume~36, pages 46595--46623. Curran Associates, Inc., 2023.
+\newblock URL \url{https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf}.
+
+\bibitem[Zheng et~al.(2024)Zheng, Zhou, Meng, Zhou, and Huang]{zheng2023large}
+Chujie Zheng, Hao Zhou, Fandong Meng, Jie Zhou, and Minlie Huang.
+\newblock Large language models are not robust multiple choice selectors.
+\newblock In B.~Kim, Y.~Yue, S.~Chaudhuri, K.~Fragkiadaki, M.~Khan, and Y.~Sun, editors, \emph{International Conference on Learning Representations}, volume 2024, pages 19426--19454, 2024.
+\newblock URL \url{https://proceedings.iclr.cc/paper_files/paper/2024/file/54dd9e0cff6d9214e20d97eb2a3bae49-Paper-Conference.pdf}.
+
+\bibitem[Saito et~al.(2023)Saito, Wachi, Wataoka, and Akimoto]{saito2023verbosity}
+Keita Saito, Akifumi Wachi, Koki Wataoka, and Youhei Akimoto.
+\newblock Verbosity bias in preference labeling by large language models.
+\newblock In \emph{NeurIPS 2023 Workshop on Instruction Tuning and Instruction Following}, 2023.
+\newblock URL \url{https://openreview.net/forum?id=magEgFpK1y}.
+
+\bibitem[Panickssery et~al.(2024)Panickssery, Bowman, and Feng]{panickssery2024llm}
+Arjun Panickssery, Samuel~R Bowman, and Shi Feng.
+\newblock Llm evaluators recognize and favor their own generations.
+\newblock \emph{Advances in Neural Information Processing Systems}, 37:\penalty0 68772--68802, 2024.
+
+\bibitem[Garg et~al.(2025)Garg, Prasad, Singhal, Kirtani, Mandal, and Kumar]{garg-etal-2025-revieweval}
+Madhav~Krishan Garg, Tejash Prasad, Tanmay Singhal, Chhavi Kirtani, Murari Mandal, and Dhruv Kumar.
+\newblock {R}eview{E}val: An evaluation framework for {AI}-generated reviews.
+\newblock In Christos Christodoulopoulos, Tanmoy Chakraborty, Carolyn Rose, and Violet Peng, editors, \emph{Findings of the Association for Computational Linguistics: EMNLP 2025}, pages 20542--20564, Suzhou, China, November 2025. Association for Computational Linguistics.
+\newblock ISBN 979-8-89176-335-7.
+\newblock \doi{10.18653/v1/2025.findings-emnlp.1120}.
+\newblock URL \url{https://aclanthology.org/2025.findings-emnlp.1120/}.
+
+\bibitem[Ebrahimi et~al.(2025)Ebrahimi, Sadeghian, Ghorbanpour, Arabzadeh, Salamat, Li, Le, Bashari, and Bagheri]{ebrahimi2025rottenreviews}
+Sajad Ebrahimi, Soroush Sadeghian, Ali Ghorbanpour, Negar Arabzadeh, Sara Salamat, Muhan Li, Hai~Son Le, Mahdi Bashari, and Ebrahim Bagheri.
+\newblock Rottenreviews: Benchmarking review quality with human and llm-based judgments.
+\newblock In \emph{Proceedings of the 34th ACM International Conference on Information and Knowledge Management}, CIKM '25, page 5642–5649, New York, NY, USA, 2025. Association for Computing Machinery.
+\newblock ISBN 9798400720406.
+\newblock \doi{10.1145/3746252.3761506}.
+\newblock URL \url{https://doi.org/10.1145/3746252.3761506}.
+
+\bibitem[Shin et~al.(2025)Shin, Tang, Lee, Kim, Lim, Cho, Hong, Lee, and Kim]{focuslevel2025}
+Hyungyu Shin, Jingyu Tang, Yoonjoo Lee, Nayoung Kim, Hyunseung Lim, Ji~Yong Cho, Hwajung Hong, Moontae Lee, and Juho Kim.
+\newblock Mind the blind spots: A focus-level evaluation framework for {LLM} reviews.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing}, pages 35630--35656, Suzhou, China, nov 2025. Association for Computational Linguistics.
+\newblock ISBN 979-8-89176-332-6.
+\newblock \doi{10.18653/v1/2025.emnlp-main.1805}.
+\newblock URL \url{https://aclanthology.org/2025.emnlp-main.1805/}.
+
+\bibitem[Dycke and Gurevych(2025)]{dycke2026automatic}
+Nils Dycke and Iryna Gurevych.
+\newblock Automatic reviewers fail to detect faulty reasoning in research papers: A new counterfactual evaluation framework.
+\newblock \emph{arXiv preprint arXiv:2508.21422}, 2025.
+\newblock \doi{10.48550/arXiv.2508.21422}.
+\newblock URL \url{https://arxiv.org/abs/2508.21422}.
+
+\bibitem[Hua et~al.(2019)Hua, Nikolov, Badugu, and Wang]{hua-etal-2019-argument}
+Xinyu Hua, Mitko Nikolov, Nikhil Badugu, and Lu~Wang.
+\newblock Argument mining for understanding peer reviews.
+\newblock In Jill Burstein, Christy Doran, and Thamar Solorio, editors, \emph{Proceedings of the 2019 Conference of the North {A}merican Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)}, pages 2131--2137, Minneapolis, Minnesota, June 2019. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/N19-1219}.
+\newblock URL \url{https://aclanthology.org/N19-1219/}.
+
+\bibitem[Peldszus and Stede(2013)]{peldzusadu}
+Andreas Peldszus and Manfred Stede.
+\newblock From argument diagrams to argumentation mining in texts: A survey.
+\newblock \emph{Int. J. Cogn. Inform. Nat. Intell.}, 7\penalty0 (1):\penalty0 1–31, January 2013.
+\newblock ISSN 1557-3958.
+\newblock \doi{10.4018/jcini.2013010101}.
+\newblock URL \url{https://doi.org/10.4018/jcini.2013010101}.
+
+\bibitem[Morgan(1985)]{novelty1}
+Peter~P. Morgan.
+\newblock Originality, novelty and priority: Three words to reckon with in scientific publishing.
+\newblock \emph{Canadian Medical Association Journal}, 132\penalty0 (1):\penalty0 8--9, 1985.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/3965061/}.
+
+\bibitem[Mishra and Torvik(2016)]{novelty2}
+Shubhanshu Mishra and Vetle~I. Torvik.
+\newblock Quantifying conceptual novelty in the biomedical literature.
+\newblock \emph{D-Lib magazine : the magazine of the Digital Library Forum}, 22 9-10, 2016.
+\newblock \doi{10.1045/september2016-mishra}.
+\newblock URL \url{https://api.semanticscholar.org/CorpusID:1732032}.
+
+\bibitem[Zhao and Zhang(2025)]{novelty3}
+Yi~Zhao and Chengzhi Zhang.
+\newblock A review on the novelty measurements of academic papers.
+\newblock \emph{Scientometrics}, 130:\penalty0 727 -- 753, 2025.
+\newblock \doi{10.1007/s11192-025-05234-0}.
+\newblock URL \url{https://api.semanticscholar.org/CorpusID:275954035}.
+
+\bibitem[Zhang et~al.(2026)Zhang, Tan, Huang, Shen, Ma, Ju, Zhang, Wang, Jing, Deng, et~al.]{zhang2026opennovelty}
+Ming Zhang, Kexin Tan, Yueyuan Huang, Yujiong Shen, Chunchun Ma, Li~Ju, Xinran Zhang, Yuhui Wang, Wenqing Jing, Jingyi Deng, et~al.
+\newblock Opennovelty: An llm-powered agentic system for verifiable scholarly novelty assessment.
+\newblock \emph{arXiv preprint arXiv:2601.01576}, 2026.
+\newblock \doi{10.48550/arXiv.2601.01576}.
+\newblock URL \url{https://arxiv.org/abs/2601.01576}.
+
+\bibitem[J\"{a}rvelin and Kek\"{a}l\"{a}inen(2002)]{NDCG}
+Kalervo J\"{a}rvelin and Jaana Kek\"{a}l\"{a}inen.
+\newblock Cumulated gain-based evaluation of ir techniques.
+\newblock \emph{ACM Trans. Inf. Syst.}, 20\penalty0 (4):\penalty0 422–446, October 2002.
+\newblock ISSN 1046-8188.
+\newblock \doi{10.1145/582415.582418}.
+\newblock URL \url{https://doi.org/10.1145/582415.582418}.
+
+\bibitem[Kennard et~al.(2022)Kennard, O{'}Gorman, Das, Sharma, Bagchi, Clinton, Yelugam, Zamani, and McCallum]{kennard-etal-2022-disapere}
+Neha~Nayak Kennard, Tim O{'}Gorman, Rajarshi Das, Akshay Sharma, Chhandak Bagchi, Matthew Clinton, Pranay~Kumar Yelugam, Hamed Zamani, and Andrew McCallum.
+\newblock {DISAPERE}: A dataset for discourse structure in peer review discussions.
+\newblock In Marine Carpuat, Marie-Catherine de~Marneffe, and Ivan~Vladimir Meza~Ruiz, editors, \emph{Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies}, pages 1234--1249, Seattle, United States, July 2022. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2022.naacl-main.89}.
+\newblock URL \url{https://aclanthology.org/2022.naacl-main.89/}.
+
+\bibitem[Hyland and Jiang(2020)]{hyland2020antithetical}
+Ken Hyland and Feng~Kevin Jiang.
+\newblock {``This work is antithetical to the spirit of research'': An anatomy of harsh peer reviews}.
+\newblock \emph{Journal of English for Academic Purposes}, 46:\penalty0 100867, 2020.
+\newblock \doi{10.1016/j.jeap.2020.100867}.
+
+\bibitem[Rao and Bareham(2022)]{rao2022civility}
+Rahul~Tony Rao and Beth Bareham.
+\newblock Regression towards the mean---a plea for civility in peer review.
+\newblock \emph{BMJ}, 379:\penalty0 o2886, 2022.
+\newblock \doi{10.1136/bmj.o2886}.
+
+\bibitem[Comanici et~al.(2025)Comanici, Bieber, Schaekermann, Pasupat, Sachdeva, et~al.]{gemini2025team}
+Gheorghe Comanici, Eric Bieber, Mike Schaekermann, Ice Pasupat, Noveen Sachdeva, et~al.
+\newblock Gemini 2.5: Pushing the frontier with advanced reasoning, multimodality, long context, and next generation agentic capabilities, 2025.
+\newblock URL \url{https://arxiv.org/abs/2507.06261}.
+
+\bibitem[Wu et~al.(2026)Wu, Zhang, Zhao, and Bao]{llmsurfacebias}
+Wenqing Wu, Chengzhi Zhang, Yi~Zhao, and Tong Bao.
+\newblock Impact of large language models on peer review opinions from a fine-grained perspective: Evidence from top conference proceedings in {AI}.
+\newblock \emph{arXiv preprint arXiv:2604.19578}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.19578}.
+
+\bibitem[{Xiaomi MiMo Team}(2026)]{mimo2026v25pro}
+{Xiaomi MiMo Team}.
+\newblock {MiMo-V2.5-Pro}.
+\newblock \url{https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro}, 2026.
+\newblock Hugging Face model card. Accessed: 2026-05-07.
+
+\bibitem[Carbonell and Goldstein(1998)]{carbonell1998use}
+Jaime Carbonell and Jade Goldstein.
+\newblock The use of mmr, diversity-based reranking for reordering documents and producing summaries.
+\newblock In \emph{Proceedings of the 21st annual international ACM SIGIR conference on Research and development in information retrieval}, pages 335--336, 1998.
+\newblock \doi{10.1145/290941.291025}.
+
+\bibitem[Cohen(1988)]{cohen1988statistical}
+Jacob Cohen.
+\newblock \emph{Statistical Power Analysis for the Behavioral Sciences}.
+\newblock Lawrence Erlbaum Associates, Hillsdale, NJ, 2nd edition, 1988.
+
+\end{thebibliography}

@@ -142,6 +142,25 @@ Runs launched through `run.py` write all structured results under the central
 
 Aggregated summary CSVs correspond to Table 1 in the paper.
 
+## Reviewer-validation audit
+
+Publication validation is intentionally stricter than `run.py`: it refuses the
+downloadable demo and requires exactly 1,000 complete paper/source sets.
+
+```bash
+pip install -r requirements-dev.txt
+python run_validation.py preflight --data-root "$DATA_ROOT"
+python run_validation.py reuse-results --data-root "$DATA_ROOT"
+python run_validation.py export-annotations --data-root "$DATA_ROOT"
+python run_validation.py run-judges --inputs judge_inputs.jsonl --phase pilot --confirm-live
+python run_validation.py report
+```
+
+The audit writes versioned artifacts under `output/validation/<run_id>/` and
+never modifies cached experiment outputs. See
+[`validation/README.md`](validation/README.md) for the annotation import,
+full-text novelty, mock, and resume workflows.
+
 ## What gets evaluated
 
 | Venue | Papers | Decisions sampled |

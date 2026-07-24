@@ -1,0 +1,14 @@
+{
+  "Decision": "Accept (Poster)",
+  "reviews": [
+    {
+      "Summary": "The paper introduces method Alpha.",
+      "Weaknesses": "The theorem needs a boundedness assumption."
+    },
+    {
+      "Summary": "The approach is promising.",
+      "Weaknesses": "The baseline coverage is narrow."
+    }
+  ]
+}
+

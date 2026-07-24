@@ -1,0 +1,3 @@
+{"item_id":"J1","paper_id":"paper_accept","system":"sea","cohort":"older","metadata":{"title":"A Synthetic Accepted Paper","authors":["A. Author"],"venue":"ICLR"},"prompt":"Assess whether the novelty concern is supported."}
+{"item_id":"J2","paper_id":"paper_reject","system":"reviewer2","cohort":"newer","metadata":{"title":"A Synthetic Rejected Paper","authors":["B. Author"],"venue":"ICML"},"prompt":"Assess whether the ablation concern is supported."}
+

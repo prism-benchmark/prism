@@ -1,0 +1,10 @@
+-r requirements.txt
+
+# Validation and test tooling. Runtime benchmarking dependencies stay in
+# requirements.txt so installing PRISM does not pull in the audit stack.
+pytest>=8.0
+pytest-cov>=5.0
+pypdf>=4.0
+requests>=2.31
+statsmodels>=0.14
+
