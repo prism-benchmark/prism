@@ -1,9 +1,17 @@
+# PRISM: A Multi-Dimensional Benchmark for Evaluating LLM Peer Reviewers
+
+PRISM (Peer Review Intelligence via Structured Multi-dimensional assessment) evaluates LLM-generated and human peer reviews of machine learning papers on four capabilities: depth of analysis, novelty assessment, flaw identification and prioritization, and constructiveness. This repository holds the evaluation code.
+
+[Project page](https://prism-benchmark.github.io/) · [Paper (arXiv:2605.26730)](https://arxiv.org/abs/2605.26730) · [Interactive demo](https://prism-benchmark.github.io/demo/) · [Scores (JSON)](https://prism-benchmark.github.io/results.json) · [llms.txt](https://prism-benchmark.github.io/llms.txt)
+
+## Quick start
+
 ```bash
 # TLDR — reproduce all paper results in 4 commands:
 pip install -r requirements.txt          # 1. install deps
 python run.py --setup-data               # 2. download, extract, and configure data
 cp .env.example .env                     # 3. only if .env was not created
-python run.py                            # 4. run all evaluations
+python run.py --conference iclr2026,icml2025,neurips2025   # 4. run the paper's evaluations
 ```
 
 > See [CONFIG_GUIDE.md](CONFIG_GUIDE.md) for detailed setup, custom providers, and per-aspect configuration options. `llm_config.yaml` is the source of truth for provider/model selection.
@@ -70,11 +78,13 @@ Re-running setup uses an existing validated `Data/input/`. Use
 ## 3. Run the paper experiment
 
 ```bash
-# Run all 4 evaluation aspects across all 5 conferences (default)
-python run.py
+# Run all 4 evaluation aspects on the paper's 600 papers
+python run.py --conference iclr2026,icml2025,neurips2025
 ```
 
-This evaluates **Depth of Analysis**, **Novelty Assessment**, **Flaw Identification & Prioritization**, and **Constructiveness** for all reviewer types (Human, SEA, Reviewer2, TreeReview, DeepReview, CycleReview) across all conferences.
+Without `--conference`, `run.py` also evaluates ICLR 2024 and ICLR 2025, which are not part of the paper's results.
+
+This evaluates **Depth of Analysis**, **Novelty Assessment**, **Flaw Identification & Prioritization**, and **Constructiveness** for all reviewer types (Human, SEA, Reviewer2, TreeReview, DeepReview, CycleReview) across the selected conferences.
 
 ### Selective runs (faster iteration)
 
@@ -163,10 +173,10 @@ full-text novelty, mock, and resume workflows.
 
 ## What gets evaluated
 
+The paper reports results on 600 papers, 200 from each of three venues.
+
 | Venue | Papers | Decisions sampled |
 |-------|--------|-------------------|
-| ICLR 2024 | 200 | Oral, Spotlight, Poster, Reject |
-| ICLR 2025 | 200 | Oral, Spotlight, Poster, Reject |
 | ICLR 2026 | 200 | Oral, Poster, Reject |
 | ICML 2025 | 200 | Oral, Spotlight, Poster, Reject |
 | NeurIPS 2025 | 200 | Oral, Spotlight, Poster, Reject |
